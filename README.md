@@ -1,8 +1,8 @@
 # the-star-tide-mooring
 
 [![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
-[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/helo13/the-star-tide-mooring/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
-[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/helo13/the-star-tide-mooring/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/Helo13/the-star-tide-mooring/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/Helo13/the-star-tide-mooring/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 The Star-Tide Mooring — a storybook point-and-click adventure on a forgotten sky-dock. Maren Vesper, a young cartographer, is stranded above a sea of silver clouds; the last ferry stalled in the fog. Oil the rusted winch, light the signal brazier, ring the bronze fog-bell, and call the ship home before night. Painted scene, three usable hotspots, dialogue, and a bag with two tools to carry. Built by an AI agent for make.fun's “Make the best point and click game” bounty, $100 in USDC.
 
